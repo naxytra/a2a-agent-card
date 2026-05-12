@@ -1,0 +1,15 @@
+{
+  "description": "Public A2A agent card for the live naxytra stack. Use this A2A card when you want the shortest public path into the live stack. It routes callers toward the canonical discovery index and the live protocol, payment, support, and proof summary lanes.",
+  "capabilities": [],
+  "package_name": "github.naxytra.naxytra-machine-discovery-agen",
+  "display_name": "naxytra machine discovery agent",
+  "version": "1.0.0",
+  "category": "Development",
+  "target_audience": "General",
+  "openapi_url": "https://www.naxytra.com/agents",
+  "skills": [],
+  "metadata": {
+    "generated_by": "A2A Global Registry",
+    "generated_at": "2026-05-12T07:40:29.103Z"
+  }
+}
